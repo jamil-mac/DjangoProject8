@@ -1,0 +1,131 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-12 15:45+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+#: DjangoProject8/settings.py:84
+msgid "English"
+msgstr "Ingliz"
+
+#: DjangoProject8/settings.py:85
+msgid "Russian"
+msgstr "Rus"
+
+#: DjangoProject8/settings.py:86
+msgid "Uzbek"
+msgstr "O'zbek"
+
+#: products/models.py:8 products/models.py:76
+msgid "image"
+msgstr "rasm"
+
+#: products/models.py:9 products/models.py:20 products/models.py:31
+#: products/models.py:42 products/models.py:53
+msgid "name"
+msgstr "nomi"
+
+#: products/models.py:15
+msgid "Category"
+msgstr "Kategoriya"
+
+#: products/models.py:16
+msgid "Categories"
+msgstr "Kategoriyalar"
+
+#: products/models.py:26
+msgid "Brand"
+msgstr ""
+
+#: products/models.py:27
+msgid "Brands"
+msgstr "Brandlar"
+
+#: products/models.py:37
+msgid "Color"
+msgstr "Rang"
+
+#: products/models.py:38
+msgid "Colors"
+msgstr "Ranglar"
+
+#: products/models.py:48
+msgid "Size"
+msgstr "O'lcham"
+
+#: products/models.py:49
+msgid "Sizes"
+msgstr "O'lchamlar"
+
+#: products/models.py:58
+msgid "category"
+msgstr "kategoriya"
+
+#: products/models.py:64
+msgid "brand"
+msgstr ""
+
+#: products/models.py:69
+msgid "colors"
+msgstr "ranglar"
+
+#: products/models.py:74
+msgid "sizes"
+msgstr "o'lchamlar"
+
+#: products/models.py:77
+msgid "short description"
+msgstr "qisqa tavsif"
+
+#: products/models.py:78
+msgid "long description"
+msgstr "to'liq tavsif"
+
+#: products/models.py:79
+msgid "price"
+msgstr "narxi"
+
+#: products/models.py:80
+msgid "discount"
+msgstr "chegirma"
+
+#: products/models.py:86
+msgid "wishlist"
+msgstr "istaklar ro'yxati"
+
+#: products/models.py:92
+msgid "cart"
+msgstr "savatcha"
+
+#: products/models.py:99
+msgid "Product"
+msgstr "Mahsulot"
+
+#: products/models.py:100
+msgid "Products"
+msgstr "Mahsulotlar"
+
+#: templates/index.html:84
+msgid "Categories of The Month"
+msgstr "Oy Kategoriyalari"
+
+#: templates/index.html:99
+msgid "Go Shop"
+msgstr "sotib olish"
+
+#: templates/index.html:113
+msgid "Featured Product"
+msgstr "Taklif qilinadigan Mahsulot"

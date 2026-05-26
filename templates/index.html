@@ -1,0 +1,159 @@
+{% extends 'layouts/base.html' %}
+
+{% load static %}
+
+{% load i18n %}
+
+{% block extra_css %}
+    <style>
+        .category-image {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid green;
+        }
+
+        .color-list {
+            display: flex;
+            gap: 10px;
+            padding: 0;
+            margin: 10px 0;
+            list-style: none;
+        }
+
+        .color-dot {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: inline-block;
+            cursor: pointer;
+            border: 2px solid #ddd;
+            transition: all 0.2s ease;
+        }
+
+        /* Hover effect */
+        .color-dot:hover {
+            transform: scale(1.15);
+            border-color: #333;
+        }
+
+        /* Optional: active/selected state */
+        .color-dot.active {
+            border: 2px solid black;
+            box-shadow: 0 0 0 2px white inset;
+        }
+    </style>
+{% endblock %}
+
+{% block content %}
+
+
+    <!-- Start Banner Hero -->
+    <div id="template-mo-zay-hero-carousel" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="container">
+                    <div class="row p-5">
+                        <div class="mx-auto col-md-8 col-lg-6 order-lg-last">
+                            <img class="img-fluid" src="{{ banner.image.url }}" alt="">
+                        </div>
+                        <div class="col-lg-6 mb-0 d-flex align-items-center">
+                            <div class="text-align-left align-self-center">
+                                <h1 class="h1 text-success">{{ banner.title }}</h1>
+                                {% if banner.sub_title %}
+                                    <h3 class="h2">{{ banner.sub_title }}</h3>
+                                {% endif %}
+                                <p>{{ banner.text }}</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!-- End Banner Hero -->
+
+
+    <!-- Start Categories of The Month -->
+    <section class="container py-5">
+        <div class="row text-center pt-3">
+            <div class="col-lg-6 m-auto">
+                <h1 class="h1">{% trans 'Categories of The Month' %}</h1>
+                <p>
+                    Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
+                    deserunt mollit anim id est laborum.
+                </p>
+            </div>
+        </div>
+        <div class="row">
+            {% for category in categories %}
+                <div class="col-12 col-md-4 p-5 mt-3"
+                     style="display: flex; align-items: center; flex-direction: column">
+                    <a href="#">
+                        <img src="{{ category.image.url }}" class="category-image">
+                    </a>
+                    <h5 class="text-center mt-3 mb-3">{{ category.name }}</h5>
+                    <p class="text-center"><a class="btn btn-success">{% trans 'Go Shop' %}</a></p>
+                </div>
+            {% endfor %}
+
+        </div>
+    </section>
+    <!-- End Categories of The Month -->
+
+
+    <!-- Start Featured Product -->
+    <section class="bg-light">
+        <div class="container py-5">
+            <div class="row text-center py-3">
+                <div class="col-lg-6 m-auto">
+                    <h1 class="h1">{% trans 'Featured Product' %}</h1>
+                    <p>
+                        Reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                        Excepteur sint occaecat cupidatat non proident.
+                    </p>
+                </div>
+            </div>
+            <div class="row">
+                {% for product in products %}
+                    <div class="col-12 col-md-4 mb-4">
+                        <div class="card h-100">
+                            <a href="{% url 'products:detail' pk=product.pk %}">
+                                <img src="{{ product.image.url }}" class="card-img-top" alt="...">
+                            </a>
+                            <div class="card-body">
+                                <ul class="list-unstyled d-flex justify-content-between">
+                                    <li>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-muted fa fa-star"></i>
+                                        <i class="text-muted fa fa-star"></i>
+                                    </li>
+                                    <li class="text-muted text-right">${{ product.get_price }}</li>
+                                </ul>
+                                <a href="{% url 'products:detail' pk=product.pk %}"
+                                   class="h2 text-decoration-none text-dark">{{ product.name }}</a>
+                                <ul class="color-list">
+                                    {% for color in product.colors.all %}
+                                        <li>
+                                            <span class="color-dot" style="background-color: {{ color.name }};"></span>
+                                        </li>
+                                    {% endfor %}
+                                </ul>
+                                <p class="card-text">{{ product.short_description }}</p>
+                                <p class="text-muted">Reviews (24)</p>
+                            </div>
+                        </div>
+                    </div>
+                {% endfor %}
+
+            </div>
+        </div>
+    </section>
+    <!-- End Featured Product -->
+
+{% endblock %}

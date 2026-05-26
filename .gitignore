@@ -1,0 +1,229 @@
+### ============================
+### PYTHON / DJANGO / DRF PROJECT
+### ============================
+
+
+### --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+test_results/
+.junit.xml
+
+# Translations
+*.mo
+*.pot
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# pyenv / poetry / pipenv / pdm
+.python-version
+Pipfile.lock
+poetry.lock
+pdm.lock
+.pdm.toml
+.pdm-python
+.pdm-build/
+
+# PEP 582
+__pypackages__/
+
+
+### --- Django ---
+*.log
+*.pyc
+settings_local.py
+db.sqlite3
+db.sqlite3-journal
+
+# Static and media
+/static/
+/staticfiles/
+/assets/
+/media/
+/uploads/
+
+# Database backups
+*.backup
+*.dump
+*.sql.gz
+
+# Environment variables
+*.env
+.env.*
+.env.local
+.env.prod
+.env.dev
+
+# Optional: ignore migrations (uncomment if needed)
+# */migrations/
+
+# Security and secrets
+secrets.json
+config_prod.json
+*.key
+*.pem
+*.crt
+
+
+### --- Django REST Framework / API Docs ---
+# Swagger / ReDoc / drf-yasg / drf-spectacular
+schema.yml
+schema.json
+/static/swagger-ui/
+static/redoc/
+
+# API documentation builds
+docs/_build/
+docs/generated/
+
+# Postman collections
+*.postman_collection.json
+*.postman_environment.json
+
+
+### --- Frontend (if applicable) ---
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+
+### --- Development Tools ---
+.vscode/
+.idea/
+.idea/*
+*.iws
+.history/
+
+# macOS / Windows / Linux junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*~
+
+# Temporary and cache files
+__cache__/
+.cache/
+tmp/
+temp/
+*.tmp
+*.temp
+
+
+### --- Testing ---
+.pytest_cache/
+test_results/
+coverage/
+htmlcov/
+cover/
+
+
+### --- Deployment / Docker / Gunicorn / Celery ---
+# Docker
+.docker/
+docker-compose*.yml
+docker-compose*.yaml
+docker-compose.override.yml
+*.pid
+*.log
+
+# Gunicorn / Celery
+gunicorn.log
+celerybeat-schedule
+celerybeat.pid
+celerybeat.log
+celery/
+
+
+### --- Documentation ---
+/site
+docs/_build/
+
+
+### --- IDEs and Tools ---
+.spyderproject
+.spyproject
+.ropeproject
+.pybuilder/
+target/
+
+
+### --- Optional tools ---
+# Jupyter / IPython
+.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# SageMath
+*.sage.py
+
+# MkDocs
+/site
+
+# Security
+*.secret
+
+
+### --- Custom DRF Section (Final Catch-All) ---
+# Local configs and secrets
+*.local
+*.secret
+
+# Backup and temp
+*.bak
+*.backup
+
+# Miscellaneous
+*.tmp
+*.temp
